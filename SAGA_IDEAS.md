@@ -109,3 +109,15 @@ Default branch `main` at [`0a8dfb147c62`](https://github.com/hrabanazviking/AGI-
 Default branch `main` at [`0a8dfb147c62`](https://github.com/hrabanazviking/AGI-Is-Already-Possible/tree/0a8dfb147c62778e49242b0d2192d2c5eed151c9); active.
 
 1. In README.md §1, provide a versioned evaluation matrix mapping each distinct capability in the operational definition to an observable criterion and a contrasting failure fixture; this makes the definition reusable independently of the surrounding argument. Check two toy systems with different capability coverage.
+
+## 2026-12-28
+
+Default branch `main` at [`2e1a76379f2f`](https://github.com/hrabanazviking/AGI-Is-Already-Possible/tree/2e1a76379f2f742ef36ae93c30002418d311d41c); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code essay: README.md §§4.5–4.7, cumulative ledger.
+
+1. In README.md §4.5 Keeper description, distinguish a halted campaign from a stalled active campaign by an explicit operator-stop state that prevents automatic restart; check a toy state table with running, stalled and intentionally stopped campaigns.
+2. In README.md §4.7 Audit trails, distinguish audit receipt metadata from sensitive payload content and define redaction/retention examples, so an illustrative credential failure cannot place a token in the log; check a synthetic rejected command and an approved action.
+3. In README.md §4.5 Gates, add a calibration example where independent reference answers include uncertain cases rather than treating binary model verdicts as ground truth; compare false approvals and false refusals in a toy ten-item set.
+
+Limitations: Static source review only; no tests run or repository changes.
