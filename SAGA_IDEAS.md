@@ -121,3 +121,14 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code essa
 3. In README.md §4.5 Gates, add a calibration example where independent reference answers include uncertain cases rather than treating binary model verdicts as ground truth; compare false approvals and false refusals in a toy ten-item set.
 
 Limitations: Static source review only; no tests run or repository changes.
+
+## 2026-12-29
+
+Default branch `main` at [`7f50989b88f0`](https://github.com/hrabanazviking/AGI-Is-Already-Possible/tree/7f50989b88f0f8f9b8b0361500d71a041ab0c1ef); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code essay: README.md §§4.2,4.6,6; cumulative ledger..
+
+1. In README.md §4.2 inference engine choices, add a compatibility-table column for model format and processor backend distinct from required memory; verify an illustrative incompatible format is not classified as a hardware shortfall.
+2. In README.md §4.6 tool integration, include a small typed input/output schema example with an explicit schema version and unsupported-version result to make tool interchange easier to maintain; compare two compatible synthetic tool revisions.
+
+Limitations: Static source review only; no tests run or repository changes.
