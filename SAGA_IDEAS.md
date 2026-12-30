@@ -132,3 +132,20 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code essa
 2. In README.md §4.6 tool integration, include a small typed input/output schema example with an explicit schema version and unsupported-version result to make tool interchange easier to maintain; compare two compatible synthetic tool revisions.
 
 Limitations: Static source review only; no tests run or repository changes.
+
+
+## 2026-12-30
+
+Default branch `main` at [`984d321fe7e2`](https://github.com/hrabanazviking/AGI-Is-Already-Possible/tree/984d321fe7e215a6eab3d0fa541d547d61b74d08); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code README.md §§4.3–4.5, cumulative ledger
+
+1. **README.md §4.3** — Add worked restart example in which an in-flight tool operation has unknown outcome and requires checking its receipt before repetition
+   - Payoff: Distinguishes restart recovery from starting a fresh turn
+   - Check: Compare a synthetic completed, missing and ambiguous receipt.
+2. **README.md §4.4** — Describe a small memory deletion/correction example in which a stale cached retrieval must be invalidated
+   - Payoff: Makes memory edits operational rather than only archival
+   - Check: Use a fictional corrected record and confirm the old cached answer is not retained.
+
+Coverage note: Static source review only; no executions or writes. Fewer than ten distinct new proposals supported by this sample; not exhaustive.
+
