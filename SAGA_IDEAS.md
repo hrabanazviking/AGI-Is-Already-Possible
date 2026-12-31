@@ -149,3 +149,19 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code READ
 
 Coverage note: Static source review only; no executions or writes. Fewer than ten distinct new proposals supported by this sample; not exhaustive.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`86584d6a2040`](https://github.com/hrabanazviking/AGI-Is-Already-Possible/tree/86584d6a20409a1a2e0030736194dfbde4e33c18); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **README.md §4.1** — Make an example memory budget split weights, session cache and working memory
+   - Payoff: Clarifies why model file size alone is not sufficient
+   - Check: Compare two hypothetical equal-size models with different caches.
+2. **README.md §4.8** — Give each hardware assumption an explicit minimum versus demonstrated value label
+   - Payoff: Separates illustrative configuration from tested evidence
+   - Check: Inspect a sample row with an unknown measured value.
+
+Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
