@@ -165,3 +165,16 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Inspect a sample row with an unknown measured value.
 
 Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`511bed806ac6`](https://github.com/hrabanazviking/AGI-Is-Already-Possible/tree/511bed806ac66a102397b3f263d3a106c723515f); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **README.md §4.0 architecture** — Replaceable interface map: Make a compact diagram labeling which layer owns durable state versus merely proposes work
+   - Payoff: Helps readers swap an engine without accidentally replacing persistence
+   - Check: Trace a fictional model replacement and one tool service restart..
+
+Coverage note: 1 qualifying public proposals; bounded sample, no code changes or tests executed.
